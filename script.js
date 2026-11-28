@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
     { name: 'Square 9 Piece', image: 'images/Square Grey 9 Piece.jpg', enquiry: 'Square Grey 9 Piece' },
     { name: 'Square 9 Piece', image: 'images/Chorus Golden 9 Piece.jpg', enquiry: 'Square Golden 9 Piece' },
     { name: 'Round 9 Piece', image: 'images/Round Tukri Grey 9 Piece.jpg', enquiry: 'Round Tukri Grey 9 Piece' },
-    { name: 'Round Brown 6 Piece', image: 'images/Round Brown 6 Piece.jpg', enquiry: 'Round Brown 6 Piece' },
+    { name: 'Round 6 Piece', image: 'images/Round Brown 6 Piece.jpg', enquiry: 'Round Brown 6 Piece' },
     { name: 'Square 6 Piece', image: 'images/Chorus Brown 6 Piece.jpg', enquiry: 'Square Brown 6 Piece' },
     { name: 'Round 6 Piece', image: 'images/Round 6 Piece.jpg', enquiry: 'Round Brown 6 Piece' },
     { name: 'Shefon 7 Piece', image: 'images/Shefon 7 Piece (Grey Color).jpg', enquiry: 'Shefon Grey 7 Piece' },
