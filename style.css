@@ -1,4 +1,4 @@
-/* BITO KITCHEN WARE — refreshed visual identity */
+/* Bito/Shefon Kitchen Jars — refreshed visual identity */
 :root{--ink:#24342d;--green:#3f5949;--green2:#6d806c;--sage:#e5e9df;--cream:#f7f5ef;--paper:#fffefa;--muted:#777d73;--line:#e6e3d9;--gold:#b69a69}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -33,7 +33,7 @@ h1 em,h2 em{font-weight:500;color:var(--green2)}
 .hero-image-frame img{width:100%;height:100%;object-fit:contain}
 .image-caption{position:absolute;bottom:0;left:0;background:var(--paper);padding:15px 23px;min-width:245px;box-shadow:0 8px 28px #26372b12}
 .image-caption span,.image-caption strong{display:block}.image-caption span{font-size:9px;letter-spacing:2px;color:var(--gold)}.image-caption strong{font:16px "Playfair Display",serif;margin-top:4px}
-.hero-stamp{position:absolute;right:0;top:24px;background:var(--green);color:white;width:83px;height:83px;border-radius:50%;display:grid;align-content:center;text-align:center;font:22px "Playfair Display",serif;line-height:1.05;outline:1px solid #fff;outline-offset:-6px}
+.hero-stamp{position:absolute;right:-6px;top:0px;background:var(--green);color:white;width:170px;height:83px;border-radius:50%;display:grid;align-content:center;text-align:center;font:22px "Playfair Display",serif;line-height:1.05;outline:1px solid #fff;outline-offset:-6px}
 .hero-stamp small{font:6px "DM Sans",sans-serif;letter-spacing:1px}
 .intro-strip{display:flex;justify-content:center;align-items:center;gap:34px;padding:22px 10px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .intro-strip span{width:4px;height:4px;border-radius:50%;background:var(--gold)}
