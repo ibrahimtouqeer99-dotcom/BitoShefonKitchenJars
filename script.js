@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function startTimer() {
     clearInterval(timer);
-    timer = setInterval(nextSlide, 4000);
+    timer = setInterval(nextSlide, 2000);
   }
 
   function restartTimer() {
