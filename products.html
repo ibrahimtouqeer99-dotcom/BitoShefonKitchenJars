@@ -18,16 +18,74 @@
   <main>
     <section class="page-hero"><span class="eyebrow">THE BITO/SHEFON COLLECTION</span><h1>Products made for<br><em>everyday moments.</em></h1><p>Explore our spice jar collections. Select a product in the showcase or browse the complete collection below.</p></section>
 
-    <section class="showcase-section">
-      <div class="section-heading"><div><span class="eyebrow">PRODUCT SHOWCASE</span><h2>Take a closer look.</h2></div><span class="showcase-count" id="slide-count">01 / 18</span></div>
-      <div class="slideshow" aria-roledescription="carousel" aria-label="Product slideshow">
-        <button class="slide-arrow prev" type="button" aria-label="Previous product">‹</button>
-        <div class="slide-image-wrap"><img id="slide-image" src="images/Brita aqua 6 Piece.jpg" alt="Brita aqua six-piece spice jar set"></div>
-        <div class="slide-details"><span class="eyebrow">Bito/Shefon Kitchen Jars</span><h3 id="slide-name">Brita 6 Piece</h3><p>Price on request</p><a id="slide-whatsapp" class="button button-dark" href="https://wa.me/923244099132" target="_blank" rel="noopener">Enquire about this product ↗</a></div>
-        <button class="slide-arrow next" type="button" aria-label="Next product">›</button>
+ 
+<section class="showcase-section">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">PRODUCT SHOWCASE</span>
+      <h2>Take a closer look.</h2>
+    </div>
+  </div>
+
+  <div class="showcase-carousel-wrap">
+
+    <div id="productsProductCarousel"
+         class="carousel slide product-carousel"
+         data-product-carousel>
+
+      <div class="carousel-inner" data-carousel-inner></div>
+
+      <button class="carousel-control-prev"
+              type="button"
+              data-bs-target="#productsProductCarousel"
+              data-bs-slide="prev"
+              aria-label="Previous product">
+
+        <span class="carousel-control-prev-icon"></span>
+
+      </button>
+
+      <button class="carousel-control-next"
+              type="button"
+              data-bs-target="#productsProductCarousel"
+              data-bs-slide="next"
+              aria-label="Next product">
+
+        <span class="carousel-control-next-icon"></span>
+
+      </button>
+
+      <div class="carousel-indicators"
+           data-carousel-indicators>
       </div>
-      <div class="slide-controls"><div class="slide-dots" id="slide-dots" aria-label="Choose a product slide"></div><span class="auto-note">Changes automatically · Use arrows to browse</span></div>
-    </section>
+
+    </div>
+
+    <div class="showcase-product-info">
+
+      <h3 data-carousel-name>Brita 6 Piece</h3>
+
+      <span data-carousel-count>01 / 18</span>
+
+      <p>Price on request</p>
+
+      <a class="button button-dark"
+         data-carousel-whatsapp
+         href="https://wa.me/923244099132"
+         target="_blank"
+         rel="noopener">
+
+        Enquire about this product ↗
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
 
     <section class="section-block all-products">
       <div class="section-heading"><div><span class="eyebrow">COMPLETE COLLECTION</span><h2>Explore all products.</h2></div><span class="showcase-count">18 PRODUCTS</span></div>
