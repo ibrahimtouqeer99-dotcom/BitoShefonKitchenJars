@@ -237,3 +237,53 @@ h1 em,h2 em{font-weight:500;color:var(--green2)}
 
 }
 
+/* Products page slideshow */
+
+.showcase-carousel-wrap {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 35px;
+    align-items: center;
+    background: var(--cream);
+    padding: 30px;
+}
+
+.showcase-carousel-wrap .product-carousel .carousel-item {
+    height: 360px;
+}
+
+.showcase-product-info h3 {
+    font: 500 32px "Playfair Display", serif;
+    margin-bottom: 10px;
+}
+
+.showcase-product-info > span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.showcase-product-info p {
+    margin: 15px 0;
+    color: var(--green2);
+    font-weight: 700;
+}
+
+@media(max-width:650px) {
+
+    .showcase-carousel-wrap {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .showcase-carousel-wrap .product-carousel .carousel-item {
+        height: 260px;
+    }
+
+    .showcase-product-info {
+        text-align: center;
+    }
+
+}
+
+
