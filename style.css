@@ -92,3 +92,148 @@ h1 em,h2 em{font-weight:500;color:var(--green2)}
 @media(max-width:900px){.site-header{padding:0 5%}.main-nav{gap:17px}.header-cta{display:none}.hero{padding-left:7%;padding-right:7%;gap:4%}.product-grid{grid-template-columns:repeat(2,1fr)}.section-block{padding-left:6%;padding-right:6%}}
 @media(max-width:650px){.site-header{height:72px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:71px;left:0;right:0;background:var(--paper);padding:18px 7%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.main-nav.open{display:flex}.hero{grid-template-columns:1fr;padding:52px 7%}.hero h1{font-size:45px}.hero-visual{justify-self:center;margin-top:25px;max-width:430px}.hero-image-frame{height:300px}.hero-note{margin-top:30px}.intro-strip{gap:10px;font-size:8px;letter-spacing:.5px}.section-block{padding:55px 6%}.section-heading{align-items:start;flex-direction:column}.featured-grid{grid-template-columns:1fr;gap:14px}.feature-tile{height:250px}.wholesale-band{padding:42px 7%;align-items:flex-start;flex-direction:column}.site-footer{grid-template-columns:1fr;gap:14px}.footer-links{justify-content:flex-start}.site-footer>small{grid-column:auto}.page-hero{padding:55px 7%}.page-hero h1{font-size:43px}.showcase-section{padding:48px 5% 20px}.slideshow{grid-template-columns:1fr;padding:22px 35px 28px;gap:20px}.slide-image-wrap{height:250px}.slide-details{text-align:center}.slide-arrow.prev{left:5px}.slide-arrow.next{right:5px}.slide-controls{align-items:flex-start;flex-direction:column;gap:12px}.product-grid{grid-template-columns:1fr 1fr;gap:12px}.product-image{height:175px;padding:10px}.product-info{padding:12px}.product-info h3{font-size:16px}.product-button{font-size:10px;padding:9px}.about-layout,.contact-layout{grid-template-columns:1fr;gap:30px}.about-image{height:300px}.values-row{grid-template-columns:1fr;gap:22px;padding:35px 8%}.contact-card{padding:27px}.whatsapp-float{right:13px;bottom:13px}}
 @media(max-width:380px){.product-grid{grid-template-columns:1fr}.intro-strip{flex-wrap:wrap}}
+
+/* ==================================
+   BOOTSTRAP PRODUCT SLIDESHOW
+================================== */
+
+.product-carousel {
+    width: 100%;
+    background: #efeee7;
+    overflow: hidden;
+}
+
+.product-carousel .carousel-item {
+    height: 390px;
+    text-align: center;
+}
+
+.product-carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 25px;
+}
+
+/* Bootstrap arrows */
+
+.product-carousel .carousel-control-prev,
+.product-carousel .carousel-control-next {
+    width: 42px;
+    height: 42px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--green);
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+.product-carousel .carousel-control-prev {
+    left: 12px;
+}
+
+.product-carousel .carousel-control-next {
+    right: 12px;
+}
+
+/* Indicators */
+
+.product-carousel .carousel-indicators {
+    margin-bottom: 10px;
+}
+
+.product-carousel .carousel-indicators button {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 0;
+}
+
+/* Homepage slideshow layout */
+
+.hero-visual {
+    position: relative;
+    max-width: 480px;
+    justify-self: end;
+    width: 100%;
+    padding: 0 24px 0 0;
+}
+
+.hero-visual .image-caption {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    min-width: auto;
+    width: 100%;
+    background: var(--paper);
+    padding: 14px 18px;
+    box-shadow: 0 8px 28px #26372b12;
+}
+
+.image-caption > span,
+.image-caption > strong {
+    display: block;
+}
+
+.image-caption > span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--gold);
+}
+
+.image-caption > strong {
+    font: 19px "Playfair Display", serif;
+    margin-top: 4px;
+}
+
+.carousel-count {
+    font-size: 10px;
+    color: var(--muted);
+    margin: 3px 0 7px;
+}
+
+.carousel-enquiry {
+    display: inline-block;
+    font-size: 11px;
+    color: var(--green);
+    font-weight: 700;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 3px;
+}
+
+.hero-stamp {
+    z-index: 5;
+}
+
+/* Mobile slideshow */
+
+@media (max-width: 650px) {
+
+    .hero-visual {
+        max-width: 430px;
+        padding: 0;
+        margin-top: 25px;
+    }
+
+    .product-carousel .carousel-item {
+        height: 280px;
+    }
+
+    .product-carousel .carousel-item img {
+        padding: 18px;
+    }
+
+    .hero-stamp {
+        right: -5px;
+        top: -15px;
+        width: 125px;
+        height: 65px;
+        font-size: 17px;
+    }
+
+    .hero-visual .image-caption {
+        padding: 13px;
+    }
+
+}
+
